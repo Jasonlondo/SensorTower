@@ -127,3 +127,5 @@ timestamp_local,variable,value,units
 2026-12-04T15:00:00-05:00,Temperature,10.777777777777779,°C
 2026-12-04T15:00:00-05:00,Wind Direction,126.0,deg
 2026-12-04T15:00:00-05:00,Wind Speed,3.7104320000000004,m/s
+2026-12-04T16:00:00-05:00,Leaf Wetness,60.0,min/h
+2026-12-04T16:00:00-05:00,Precipitation,1.016,mm
