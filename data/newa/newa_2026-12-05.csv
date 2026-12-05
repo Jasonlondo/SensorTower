@@ -115,6 +115,7 @@ timestamp_local,variable,value,units
 2026-12-05T14:00:00-05:00,Leaf Wetness,13.0,min/h
 2026-12-05T14:00:00-05:00,Precipitation,0.0,mm
 2026-12-05T14:00:00-05:00,RH,88.0,%
+2026-12-05T14:00:00-05:00,Solar Radiation,6.0,W/m²
 2026-12-05T14:00:00-05:00,Temperature,10.277777777777779,°C
 2026-12-05T14:00:00-05:00,Wind Direction,319.0,deg
 2026-12-05T14:00:00-05:00,Wind Speed,2.995168,m/s
