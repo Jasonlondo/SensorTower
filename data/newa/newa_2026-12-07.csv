@@ -1,3 +1,8 @@
 timestamp_local,variable,value,units
-2026-12-07T00:00:00-05:00,Leaf Wetness,60.0,min/h
-2026-12-07T00:00:00-05:00,Precipitation,0.508,mm
+2026-12-07T00:00:00-05:00,Dew Point,8.555555555555555,°C
+2026-12-07T00:00:00-05:00,Leaf Wetness,38.0,min/h
+2026-12-07T00:00:00-05:00,Precipitation,0.254,mm
+2026-12-07T00:00:00-05:00,RH,94.0,%
+2026-12-07T00:00:00-05:00,Temperature,9.5,°C
+2026-12-07T00:00:00-05:00,Wind Direction,157.0,deg
+2026-12-07T00:00:00-05:00,Wind Speed,6.7056,m/s
