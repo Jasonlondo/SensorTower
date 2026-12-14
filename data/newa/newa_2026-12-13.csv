@@ -147,6 +147,7 @@ timestamp_local,variable,value,units
 2026-12-13T18:00:00-05:00,Leaf Wetness,2.0,min/h
 2026-12-13T18:00:00-05:00,Precipitation,0.0,mm
 2026-12-13T18:00:00-05:00,RH,65.0,%
+2026-12-13T18:00:00-05:00,Solar Radiation,0.0,W/m²
 2026-12-13T18:00:00-05:00,Temperature,9.11111111111111,°C
 2026-12-13T18:00:00-05:00,Wind Direction,192.0,deg
 2026-12-13T18:00:00-05:00,Wind Speed,2.68224,m/s
@@ -154,7 +155,6 @@ timestamp_local,variable,value,units
 2026-12-13T19:00:00-05:00,Leaf Wetness,15.0,min/h
 2026-12-13T19:00:00-05:00,Precipitation,0.0,mm
 2026-12-13T19:00:00-05:00,RH,68.0,%
-2026-12-13T19:00:00-05:00,Solar Radiation,0.0,W/m²
 2026-12-13T19:00:00-05:00,Temperature,8.499999999999998,°C
 2026-12-13T19:00:00-05:00,Wind Direction,201.0,deg
 2026-12-13T19:00:00-05:00,Wind Speed,2.68224,m/s
