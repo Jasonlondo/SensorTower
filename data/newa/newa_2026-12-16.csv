@@ -127,4 +127,12 @@ timestamp_local,variable,value,units
 2026-12-16T15:00:00-05:00,Temperature,0.7222222222222207,°C
 2026-12-16T15:00:00-05:00,Wind Direction,309.0,deg
 2026-12-16T15:00:00-05:00,Wind Speed,3.978656,m/s
+2026-12-16T16:00:00-05:00,Dew Point,-4.0,°C
+2026-12-16T16:00:00-05:00,Leaf Wetness,0.0,min/h
 2026-12-16T16:00:00-05:00,Precipitation,0.0,mm
+2026-12-16T16:00:00-05:00,RH,73.0,%
+2026-12-16T16:00:00-05:00,Solar Radiation,3.0,W/m²
+2026-12-16T16:00:00-05:00,Temperature,0.22222222222222143,°C
+2026-12-16T16:00:00-05:00,Wind Direction,298.0,deg
+2026-12-16T16:00:00-05:00,Wind Speed,8.985504,m/s
+2026-12-16T17:00:00-05:00,Precipitation,0.0,mm
