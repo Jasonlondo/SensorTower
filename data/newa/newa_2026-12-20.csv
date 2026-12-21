@@ -143,3 +143,4 @@ timestamp_local,variable,value,units
 2026-12-20T17:00:00-05:00,Temperature,5.166666666666665,°C
 2026-12-20T17:00:00-05:00,Wind Direction,248.0,deg
 2026-12-20T17:00:00-05:00,Wind Speed,4.559807999999999,m/s
+2026-12-20T18:00:00-05:00,Precipitation,0.0,mm
