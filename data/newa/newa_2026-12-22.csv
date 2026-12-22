@@ -1,2 +1,8 @@
 timestamp_local,variable,value,units
+2026-12-22T00:00:00-05:00,Dew Point,-2.8888888888888884,°C
+2026-12-22T00:00:00-05:00,Leaf Wetness,0.0,min/h
 2026-12-22T00:00:00-05:00,Precipitation,0.0,mm
+2026-12-22T00:00:00-05:00,RH,72.0,%
+2026-12-22T00:00:00-05:00,Temperature,1.6111111111111103,°C
+2026-12-22T00:00:00-05:00,Wind Direction,272.0,deg
+2026-12-22T00:00:00-05:00,Wind Speed,2.995168,m/s
