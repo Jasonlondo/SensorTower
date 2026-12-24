@@ -107,6 +107,8 @@ timestamp_local,variable,value,units
 2026-12-24T13:00:00-05:00,Leaf Wetness,60.0,min/h
 2026-12-24T13:00:00-05:00,Precipitation,2.032,mm
 2026-12-24T13:00:00-05:00,RH,95.0,%
+2026-12-24T13:00:00-05:00,Solar Radiation,6.0,W/m²
 2026-12-24T13:00:00-05:00,Temperature,6.722222222222223,°C
 2026-12-24T13:00:00-05:00,Wind Direction,298.0,deg
 2026-12-24T13:00:00-05:00,Wind Speed,4.291583999999999,m/s
+2026-12-24T14:00:00-05:00,Precipitation,0.0,mm
