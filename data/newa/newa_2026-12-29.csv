@@ -83,7 +83,7 @@ timestamp_local,variable,value,units
 2026-12-29T10:00:00-05:00,Leaf Wetness,60.0,min/h
 2026-12-29T10:00:00-05:00,Precipitation,0.0,mm
 2026-12-29T10:00:00-05:00,RH,99.0,%
-2026-12-29T10:00:00-05:00,Solar Radiation,4.0,W/m²
+2026-12-29T10:00:00-05:00,Solar Radiation,3.0,W/m²
 2026-12-29T10:00:00-05:00,Temperature,0.6111111111111119,°C
 2026-12-29T10:00:00-05:00,Wind Direction,299.0,deg
 2026-12-29T10:00:00-05:00,Wind Speed,2.2799039999999997,m/s
@@ -127,4 +127,12 @@ timestamp_local,variable,value,units
 2026-12-29T15:00:00-05:00,Temperature,1.2777777777777761,°C
 2026-12-29T15:00:00-05:00,Wind Direction,330.0,deg
 2026-12-29T15:00:00-05:00,Wind Speed,2.01168,m/s
+2026-12-29T16:00:00-05:00,Dew Point,-1.0555555555555547,°C
+2026-12-29T16:00:00-05:00,Leaf Wetness,0.0,min/h
 2026-12-29T16:00:00-05:00,Precipitation,0.0,mm
+2026-12-29T16:00:00-05:00,RH,84.0,%
+2026-12-29T16:00:00-05:00,Solar Radiation,1.0,W/m²
+2026-12-29T16:00:00-05:00,Temperature,1.2777777777777761,°C
+2026-12-29T16:00:00-05:00,Wind Direction,311.0,deg
+2026-12-29T16:00:00-05:00,Wind Speed,4.559807999999999,m/s
+2026-12-29T17:00:00-05:00,Precipitation,0.0,mm
