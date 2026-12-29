@@ -147,6 +147,7 @@ timestamp_local,variable,value,units
 2026-12-28T18:00:00-05:00,Leaf Wetness,60.0,min/h
 2026-12-28T18:00:00-05:00,Precipitation,0.508,mm
 2026-12-28T18:00:00-05:00,RH,96.0,%
+2026-12-28T18:00:00-05:00,Solar Radiation,0.0,W/m²
 2026-12-28T18:00:00-05:00,Temperature,1.8888888888888882,°C
 2026-12-28T18:00:00-05:00,Wind Direction,8.0,deg
 2026-12-28T18:00:00-05:00,Wind Speed,6.3032639999999995,m/s
