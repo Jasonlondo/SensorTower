@@ -75,7 +75,7 @@ timestamp_local,variable,value,units
 2026-12-30T09:00:00-05:00,Leaf Wetness,12.0,min/h
 2026-12-30T09:00:00-05:00,Precipitation,0.0,mm
 2026-12-30T09:00:00-05:00,RH,79.0,%
-2026-12-30T09:00:00-05:00,Solar Radiation,3.0,W/m²
+2026-12-30T09:00:00-05:00,Solar Radiation,1.0,W/m²
 2026-12-30T09:00:00-05:00,Temperature,-1.3888888888888888,°C
 2026-12-30T09:00:00-05:00,Wind Direction,303.0,deg
 2026-12-30T09:00:00-05:00,Wind Speed,2.2799039999999997,m/s
@@ -83,7 +83,7 @@ timestamp_local,variable,value,units
 2026-12-30T10:00:00-05:00,Leaf Wetness,9.0,min/h
 2026-12-30T10:00:00-05:00,Precipitation,0.0,mm
 2026-12-30T10:00:00-05:00,RH,75.0,%
-2026-12-30T10:00:00-05:00,Solar Radiation,12.0,W/m²
+2026-12-30T10:00:00-05:00,Solar Radiation,6.0,W/m²
 2026-12-30T10:00:00-05:00,Temperature,-0.3888888888888885,°C
 2026-12-30T10:00:00-05:00,Wind Direction,307.0,deg
 2026-12-30T10:00:00-05:00,Wind Speed,2.2799039999999997,m/s
@@ -91,7 +91,7 @@ timestamp_local,variable,value,units
 2026-12-30T11:00:00-05:00,Leaf Wetness,0.0,min/h
 2026-12-30T11:00:00-05:00,Precipitation,0.0,mm
 2026-12-30T11:00:00-05:00,RH,67.0,%
-2026-12-30T11:00:00-05:00,Solar Radiation,20.0,W/m²
+2026-12-30T11:00:00-05:00,Solar Radiation,14.0,W/m²
 2026-12-30T11:00:00-05:00,Temperature,0.8888888888888897,°C
 2026-12-30T11:00:00-05:00,Wind Direction,317.0,deg
 2026-12-30T11:00:00-05:00,Wind Speed,2.995168,m/s
@@ -107,7 +107,7 @@ timestamp_local,variable,value,units
 2026-12-30T13:00:00-05:00,Leaf Wetness,0.0,min/h
 2026-12-30T13:00:00-05:00,Precipitation,0.0,mm
 2026-12-30T13:00:00-05:00,RH,62.0,%
-2026-12-30T13:00:00-05:00,Solar Radiation,23.0,W/m²
+2026-12-30T13:00:00-05:00,Solar Radiation,24.0,W/m²
 2026-12-30T13:00:00-05:00,Temperature,1.722222222222223,°C
 2026-12-30T13:00:00-05:00,Wind Direction,343.0,deg
 2026-12-30T13:00:00-05:00,Wind Speed,3.7104320000000004,m/s
@@ -123,7 +123,7 @@ timestamp_local,variable,value,units
 2026-12-30T15:00:00-05:00,Leaf Wetness,0.0,min/h
 2026-12-30T15:00:00-05:00,Precipitation,0.0,mm
 2026-12-30T15:00:00-05:00,RH,60.0,%
-2026-12-30T15:00:00-05:00,Solar Radiation,14.0,W/m²
+2026-12-30T15:00:00-05:00,Solar Radiation,11.0,W/m²
 2026-12-30T15:00:00-05:00,Temperature,2.5,°C
 2026-12-30T15:00:00-05:00,Wind Direction,333.0,deg
 2026-12-30T15:00:00-05:00,Wind Speed,2.2799039999999997,m/s
