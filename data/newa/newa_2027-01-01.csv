@@ -163,6 +163,7 @@ timestamp_local,variable,value,units
 2027-01-01T20:00:00-05:00,Leaf Wetness,12.0,min/h
 2027-01-01T20:00:00-05:00,Precipitation,0.0,mm
 2027-01-01T20:00:00-05:00,RH,73.0,%
+2027-01-01T20:00:00-05:00,Solar Radiation,0.0,W/m²
 2027-01-01T20:00:00-05:00,Temperature,1.722222222222223,°C
 2027-01-01T20:00:00-05:00,Wind Direction,288.0,deg
 2027-01-01T20:00:00-05:00,Wind Speed,0.312928,m/s
@@ -170,6 +171,7 @@ timestamp_local,variable,value,units
 2027-01-01T21:00:00-05:00,Leaf Wetness,12.0,min/h
 2027-01-01T21:00:00-05:00,Precipitation,0.0,mm
 2027-01-01T21:00:00-05:00,RH,83.0,%
+2027-01-01T21:00:00-05:00,Solar Radiation,0.0,W/m²
 2027-01-01T21:00:00-05:00,Temperature,1.6111111111111103,°C
 2027-01-01T21:00:00-05:00,Wind Direction,278.0,deg
 2027-01-01T21:00:00-05:00,Wind Speed,2.01168,m/s
